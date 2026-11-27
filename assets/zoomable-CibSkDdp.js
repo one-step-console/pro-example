@@ -1,0 +1,8 @@
+
+/**
+ * 由 One-step Console 提供技术支持
+ * Powered by One-step Console
+ * https://one-step-console.hurui.me
+ */
+  
+import{Ai as e,Cn as t,Ji as n,Pi as r,Ri as i,Rr as a,Wi as o,Zr as s,ei as c,gi as l,ii as u,ji as d,ni as f,rn as p,ti as m,tn as h,xi as g}from"./index-BYwDQlXz.js";import{t as _}from"./page-header-B5LtGuC3.js";import{t as v}from"./client-Dfvzj6n2.js";var y={class:`h-20 w-20 block`,src:`https://one-step-console.hurui.me/logo.png`},b={class:`h-20 w-20 block`,src:`https://one-step-console.hurui.me/logo.png`},x=u({__name:`zoomable`,setup(u){v({title:`menu.feature.zoomable`,icon:`i-mingcute:zoom-in-line`});let{t:x}=a(),S=i(!1);return(i,a)=>{let u=_,v=h,C=t,w=p,T=g(`zoomable`);return l(),c(`div`,null,[f(u,{title:o(x)(`menu.feature.zoomable`)},null,8,[`title`]),f(v,null,{default:e(()=>[d(s(`img`,y,null,512),[[T]])]),_:1}),f(v,null,{default:e(()=>[f(C,{onClick:a[0]||=e=>S.value=!0},{default:e(()=>[m(n(o(x)(`modal`)),1)]),_:1}),f(w,{modelValue:o(S),"onUpdate:modelValue":a[1]||=e=>r(S)?S.value=e:null,header:!1,footer:!1,"content-class":`min-h-auto`},{default:e(()=>[d(s(`img`,b,null,512),[[T]])]),_:1},8,[`modelValue`])]),_:1})])}}});function S(e){let t=e;t.__i18n=t.__i18n||[],t.__i18n.push({locale:``,resource:{"zh-cn":{modal:{t:0,b:{t:2,i:[{t:3}],s:`在模态框中`}}},"zh-tw":{modal:{t:0,b:{t:2,i:[{t:3}],s:`在模態框中`}}},en:{modal:{t:0,b:{t:2,i:[{t:3}],s:`In modal`}}}}})}typeof S==`function`&&S(x);var C=x;export{C as default};

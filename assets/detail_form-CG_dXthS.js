@@ -1,0 +1,8 @@
+
+/**
+ * 由 One-step Console 提供技术支持
+ * Powered by One-step Console
+ * https://one-step-console.hurui.me
+ */
+  
+import{Ai as e,Bt as t,Di as n,Ri as r,ei as i,gi as a,ii as o,in as s,ji as c,ln as l,mi as u,ni as d,p as f,un as p,xi as m}from"./index-BYwDQlXz.js";var h={list:e=>f.get(`standard_module/list`,{params:e,fake:!0}),detail:e=>f.get(`standard_module/detail`,{params:{id:e},fake:!0}),create:e=>f.post(`standard_module/create`,e,{fake:!0}),edit:e=>f.post(`standard_module/edit`,e,{fake:!0}),delete:e=>f.post(`standard_module/delete`,{id:e},{fake:!0})},g=o({__name:`index`,props:{id:{default:``}},setup(o,{expose:f}){let g=o,_=r(!1),v=n(`formRef`),y=r({id:g.id,title:``}),b={title(e){return e?!0:`请输入标题`}};u(()=>{y.value.id!==``&&x()});function x(){_.value=!0,h.detail(y.value.id).then(e=>{_.value=!1,y.value.title=e.data.title}).catch(()=>{_.value=!1})}async function S(){return(await v.value?.validate())?.valid?(y.value.id===``?(await h.create(y.value),t().success(`新增成功`)):(await h.edit(y.value),t().success(`编辑成功`)),!0):!1}return f({submit:S}),(t,n)=>{let r=s,o=p,u=l,f=m(`loading`);return c((a(),i(`div`,null,[d(u,{ref_key:`formRef`,ref:v,model:y.value,"validation-schema":b,"label-placement":`right`,"label-width":120},{default:e(()=>[d(o,{name:`title`,label:`标题`,required:``},{default:e(()=>[d(r,{placeholder:`请输入标题`,class:`w-full`})]),_:1})]),_:1},8,[`model`])])),[[f,_.value]])}}});export{h as n,g as t};

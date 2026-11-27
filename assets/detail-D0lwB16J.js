@@ -1,0 +1,8 @@
+
+/**
+ * 由 One-step Console 提供技术支持
+ * Powered by One-step Console
+ * https://one-step-console.hurui.me
+ */
+  
+import{Ai as e,Cn as t,Di as n,Qr as r,Zr as i,dr as a,ei as o,gi as s,ii as c,l,ni as u,ti as d,tn as f}from"./index-BYwDQlXz.js";import{t as p}from"./detail_form-CG_dXthS.js";import{t as m}from"./fixed-bar-Cl7sQGUh.js";import{t as h}from"./page-header-B5LtGuC3.js";import{t as g}from"./client-Dfvzj6n2.js";import{r as _}from"./views-BPUZ9tAG.js";var v={class:`max-w-4xl w-full`},y=c({__name:`detail`,props:{id:{}},setup(c){g({title:`menu.standardModule.create`,style:`custom`});let y=c,b=_(),x=n(`formRef`);function S(){x.value?.submit().then(e=>{e&&(l.emit(`get-data-list`),C())})}function C(){b.removeWindow(`standard_module_example/detail`)}return(n,c)=>{let l=a,g=t,_=h,b=m,w=f;return s(),o(`div`,null,[u(b,{position:`top`,class:`p-0`},{default:e(()=>[u(_,{title:y.id?`编辑标准模块`:`新增标准模块`,class:`stage-window-handle mb-0 border-b-none cursor-grab active:cursor-grabbing`},{default:e(()=>[u(g,{variant:`outline`,size:`icon-sm`,class:`rounded-full`,onClick:C},{default:e(()=>[u(l,{name:`i-ep:close`})]),_:1})]),_:1},8,[`title`])]),_:1}),u(w,null,{default:e(()=>[i(`div`,v,[(s(),r(p,{id:y.id,key:y.id,ref_key:`formRef`,ref:x},null,8,[`id`]))])]),_:1}),u(b,{position:`bottom`,class:`flex-center gap-4`},{default:e(()=>[u(g,{onClick:S},{default:e(()=>[...c[0]||=[d(` 提交 `,-1)]]),_:1}),u(g,{variant:`outline`,onClick:C},{default:e(()=>[...c[1]||=[d(` 取消 `,-1)]]),_:1})]),_:1})])}}});export{y as default};

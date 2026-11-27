@@ -1,0 +1,8 @@
+
+/**
+ * 由 One-step Console 提供技术支持
+ * Powered by One-step Console
+ * https://one-step-console.hurui.me
+ */
+  
+.ui-showcase[data-v-70700897]{--showcase-line:color-mix(in oklch, oklch(var(--border)) 82%, transparent)}.preview-card[data-v-70700897]:hover,.preview-card[data-v-70700897]:focus-visible{background:color-mix(in oklch, var(--accent-line) 7%, oklch(var(--background)));border-color:color-mix(in oklch, var(--accent-line) 62%, oklch(var(--border)));transform:translateY(-2px)}@media (prefers-reduced-motion:reduce){.preview-card[data-v-70700897],.preview-card img[data-v-70700897]{transition:none}.preview-card[data-v-70700897]:hover,.preview-card[data-v-70700897]:focus-visible,.preview-card:hover img[data-v-70700897],.preview-card:focus-visible img[data-v-70700897]{transform:none}}
